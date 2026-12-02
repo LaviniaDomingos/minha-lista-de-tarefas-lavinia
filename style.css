@@ -1,0 +1,176 @@
+/* A página inteira */
+body {
+   background: #eaf2f8;
+   color: #333;
+   font-family: Arial, sans-serif;
+   margin: 0;
+   padding: 20px;
+}
+
+/* A caixa central */
+.cartao {
+   background: white;
+   max-width: 700px;
+   margin: 30px auto;
+   padding: 30px;
+   border-radius: 12px;
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Título da página */
+.titulo-pagina {
+   color: #246da5;
+   font-size: 28px;
+   text-align: center;
+   margin-bottom: 10px;
+}
+
+/* Nome do grupo */
+.dono {
+   color: #666;
+   font-size: 14px;
+   text-align: center;
+   margin-bottom: 25px;
+}
+
+/* Rodapé */
+.rodape {
+   color: #777;
+   font-size: 13px;
+   text-align: center;
+   margin-top: 30px;
+}
+
+/* FORMULÁRIO */
+.formulario {
+   display: flex;
+   gap: 10px;
+   justify-content: center;
+   align-items: center;
+}
+
+.campo {
+   width: 240px;
+   padding: 10px 8px;
+   box-sizing: border-box;
+   border: 1px solid #ccc;
+   border-radius: 6px;
+   font-size: 14px;
+}
+
+.botao-adicionar {
+   background: #589edf;
+   color: white;
+   border: none;
+   border-radius: 6px;
+   padding: 10px 18px;
+   font-size: 14px;
+   font-weight: bold;
+   cursor: pointer;
+}
+
+.botao-adicionar:hover {
+   background: #347fbd;
+   opacity: 0.9;
+}
+
+/* AVISOS E CONTADOR */
+.aviso {
+   background: #eaf4fc;
+   color: #246da5;
+   padding: 12px;
+   border-radius: 6px;
+   margin-top: 15px;
+}
+
+.contador {
+   font-size: 14px;
+   font-weight: bold;
+   margin-top: 15px;
+}
+
+/* LISTA DE TAREFAS */
+.lista {
+   list-style: none;
+   padding: 0;
+   margin-top: 20px;
+}
+
+.tarefa {
+   display: flex;
+   gap: 10px;
+   align-items: center;
+   padding: 15px;
+   margin-bottom: 10px;
+   border: 1px solid #ddd;
+   border-radius: 8px;
+   background: #fafafa;
+}
+
+.titulo {
+   flex: 1;
+   font-size: 15px;
+}
+
+.etiqueta {
+   background: #e3edf7;
+   padding: 5px 9px;
+   border-radius: 5px;
+   font-size: 12px;
+}
+
+/* PRIORIDADES */
+.prioridade-baixa {
+   border-left: 6px solid green;
+}
+
+.prioridade-media {
+   border-left: 6px solid orange;
+}
+
+.prioridade-alta {
+   border-left: 6px solid red;
+}
+
+/* TAREFA CONCLUÍDA */
+.concluida {
+    opacity: 1;
+}
+
+.concluida .titulo {
+    opacity: 0.5;
+    text-decoration: line-through;
+}
+
+/* BOTÃO CONCLUIR */
+.botao-concluir {
+   background: #4caf50;
+   color: white;
+   border: none;
+   border-radius: 5px;
+   padding: 7px 10px;
+   cursor: pointer;
+}
+
+/* BOTÃO APAGAR */
+.botao-apagar {
+   background: #e45b5b;
+   color: white;
+   border: none;
+   border-radius: 5px;
+   padding: 7px 10px;
+   cursor: pointer;
+}
+
+/* LISTA VAZIA */
+.vazio {
+   color: #888;
+   text-align: center;
+   padding: 20px;
+}
+
+/* NÃO APAGAR */
+.aviso:empty,
+.contador:empty {
+   display: none;
+}
