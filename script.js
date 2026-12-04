@@ -25,7 +25,7 @@ const API_URL = "https://api-production-7f711ce6.up.railway.app";
 // as tarefas de vocês das tarefas dos outros grupos.
 // Escolham um nome que nenhum outro grupo vai usar.
 // Exemplo: const NOME_DO_GRUPO = "Grupo 3 - Ana, João e Bia";
-const NOME_DO_GRUPO = "Lavínia Domingos";
+const NOME_DO_GRUPO = "Lavínia Domingos e Thiago Alencar";
 
 
 // =====================================================================
